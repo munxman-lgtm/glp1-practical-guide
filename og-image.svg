@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <!-- Deep teal-to-navy gradient — clinical, trustworthy -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d3d56;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#083349;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#041e2e;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Subtle highlight panel -->
+    <linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.06" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.01" />
+    </linearGradient>
+
+    <!-- Accent line gradient -->
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4fc3a1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a9d8f;stop-opacity:0.4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)" />
+
+  <!-- Subtle geometric panel (right side) -->
+  <rect x="700" y="0" width="500" height="630" fill="url(#panel)" />
+
+  <!-- Decorative circle — large, faint -->
+  <circle cx="980" cy="315" r="280" fill="none" stroke="#ffffff" stroke-width="1" stroke-opacity="0.07" />
+  <circle cx="980" cy="315" r="200" fill="none" stroke="#4fc3a1" stroke-width="1" stroke-opacity="0.10" />
+
+  <!-- Top accent bar -->
+  <rect x="80" y="72" width="160" height="4" rx="2" fill="url(#accent)" />
+
+  <!-- Tag line above title -->
+  <text x="80" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#4fc3a1" letter-spacing="3" font-weight="400">PHYSICIAN · PATIENT · 42 KG LOST</text>
+
+  <!-- Main headline — line 1 -->
+  <text x="80" y="160" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#ffffff" font-weight="700" letter-spacing="-1">I Lost 42 kg on GLP-1.</text>
+
+  <!-- Main headline — line 2 -->
+  <text x="80" y="238" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#ffffff" font-weight="700" letter-spacing="-1">Here's What Nobody</text>
+
+  <!-- Main headline — line 3 -->
+  <text x="80" y="316" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#ffffff" font-weight="700" letter-spacing="-1">Told Me.</text>
+
+  <!-- Divider line -->
+  <rect x="80" y="346" width="480" height="2" rx="1" fill="#4fc3a1" opacity="0.5" />
+
+  <!-- Sub-copy -->
+  <text x="80" y="394" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#a8c8d8" font-weight="400">Free GLP-1 Survival Checklist — 7 evidence-based steps</text>
+  <text x="80" y="424" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#a8c8d8" font-weight="400">your doctor probably won't walk you through.</text>
+
+  <!-- CTA pill button -->
+  <rect x="80" y="468" width="300" height="52" rx="26" fill="#4fc3a1" />
+  <text x="230" y="500" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#041e2e" font-weight="700" text-anchor="middle" letter-spacing="0.5">Get the Free Checklist →</text>
+
+  <!-- Author attribution -->
+  <text x="80" y="568" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#6a9ab0" font-weight="400">Dr. Ingmar Lindström, MD  ·  glp1practicalguide.com</text>
+
+  <!-- Right-side decorative numbers (subtle) -->
+  <text x="960" y="220" font-family="Georgia, serif" font-size="140" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="0.06">7</text>
+  <text x="960" y="290" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#4fc3a1" text-anchor="middle" opacity="0.6" letter-spacing="2">EVIDENCE-BASED STEPS</text>
+
+  <!-- Decorative dots grid (right panel) -->
+  <g opacity="0.12">
+    <circle cx="820" cy="420" r="3" fill="#4fc3a1" />
+    <circle cx="850" cy="420" r="3" fill="#4fc3a1" />
+    <circle cx="880" cy="420" r="3" fill="#4fc3a1" />
+    <circle cx="820" cy="450" r="3" fill="#4fc3a1" />
+    <circle cx="850" cy="450" r="3" fill="#4fc3a1" />
+    <circle cx="880" cy="450" r="3" fill="#4fc3a1" />
+    <circle cx="820" cy="480" r="3" fill="#4fc3a1" />
+    <circle cx="850" cy="480" r="3" fill="#4fc3a1" />
+    <circle cx="880" cy="480" r="3" fill="#4fc3a1" />
+  </g>
+</svg>

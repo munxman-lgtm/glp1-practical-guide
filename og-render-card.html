@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!--
+  OG IMAGE RENDER CARD
+  =====================
+  Open this file in a browser at exactly 1200×630px viewport, then screenshot.
+  Or use: npx playwright screenshot --viewport-size=1200,630 og-render-card.html og-image.jpg
+
+  The SVG version (og-image.svg) is also committed for direct use
+  where SVG og:image is supported.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1200">
+  <title>OG Image Card — GLP-1 Practical Guide</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif;
+      background: linear-gradient(135deg, #0d3d56 0%, #083349 60%, #041e2e 100%);
+      color: #ffffff;
+      position: relative;
+    }
+
+    /* Right panel overlay */
+    .panel-overlay {
+      position: absolute;
+      top: 0; right: 0;
+      width: 500px; height: 630px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.01) 100%);
+    }
+
+    /* Decorative circles */
+    .circle-outer {
+      position: absolute;
+      top: 50%; right: 220px;
+      transform: translate(50%, -50%);
+      width: 560px; height: 560px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.07);
+    }
+    .circle-inner {
+      position: absolute;
+      top: 50%; right: 220px;
+      transform: translate(50%, -50%);
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      border: 1px solid rgba(79,195,161,0.12);
+    }
+
+    /* Large decorative number */
+    .deco-number {
+      position: absolute;
+      right: 220px;
+      top: 50%;
+      transform: translate(50%, -60%);
+      font-family: Georgia, serif;
+      font-size: 200px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.05);
+      line-height: 1;
+      user-select: none;
+    }
+    .deco-label {
+      position: absolute;
+      right: 220px;
+      top: 50%;
+      transform: translate(50%, 50%);
+      font-size: 13px;
+      letter-spacing: 3px;
+      color: rgba(79,195,161,0.55);
+      text-transform: uppercase;
+      text-align: center;
+      width: 200px;
+      margin-right: -100px;
+    }
+
+    /* Main content area */
+    .content {
+      position: absolute;
+      top: 0; left: 0;
+      width: 700px; height: 630px;
+      padding: 52px 80px 44px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .tag {
+      font-size: 12px;
+      letter-spacing: 3.5px;
+      color: #4fc3a1;
+      text-transform: uppercase;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    .accent-bar {
+      width: 140px;
+      height: 3px;
+      background: linear-gradient(90deg, #4fc3a1 0%, rgba(42,157,143,0.3) 100%);
+      border-radius: 2px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 52px;
+      font-weight: 700;
+      line-height: 1.13;
+      letter-spacing: -0.5px;
+      color: #ffffff;
+      margin-bottom: 0;
+    }
+
+    .divider {
+      width: 420px;
+      height: 2px;
+      background: rgba(79,195,161,0.45);
+      border-radius: 1px;
+      margin: 20px 0 16px;
+    }
+
+    .sub-copy {
+      font-size: 18px;
+      color: #a8c8d8;
+      line-height: 1.5;
+      font-weight: 400;
+      margin-bottom: 24px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: #4fc3a1;
+      color: #041e2e;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      padding: 13px 32px;
+      border-radius: 26px;
+      text-decoration: none;
+      width: fit-content;
+      margin-bottom: auto;
+    }
+
+    .author {
+      font-size: 13px;
+      color: #6a9ab0;
+      margin-top: 18px;
+      letter-spacing: 0.2px;
+    }
+
+    /* Dot grid */
+    .dot-grid {
+      position: absolute;
+      right: 310px;
+      bottom: 110px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      opacity: 0.15;
+    }
+    .dot-grid span {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #4fc3a1;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="panel-overlay"></div>
+  <div class="circle-outer"></div>
+  <div class="circle-inner"></div>
+  <div class="deco-number">7</div>
+  <div class="deco-label">Evidence-based steps</div>
+
+  <div class="dot-grid">
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="content">
+    <div class="tag">Physician · Patient · 42 kg Lost</div>
+    <div class="accent-bar"></div>
+
+    <h1>I Lost 42 kg on GLP-1.<br>Here's What Nobody<br>Told Me.</h1>
+
+    <div class="divider"></div>
+
+    <p class="sub-copy">
+      Free GLP-1 Survival Checklist — 7 evidence-based steps<br>
+      your doctor probably won't walk you through.
+    </p>
+
+    <div class="cta-btn">Get the Free Checklist →</div>
+
+    <div class="author">Dr. Ingmar Lindström, MD &nbsp;·&nbsp; glp1practicalguide.com</div>
+  </div>
+
+</body>
+</html>
